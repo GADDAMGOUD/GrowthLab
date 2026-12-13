@@ -1,0 +1,6 @@
+budget,cost_per_contact,profit_per_response,available_customers,targeted_customers,campaign_cost,unused_budget,expected_responses,expected_response_rate,expected_net_profit,simulated_roi_percent,random_expected_responses,random_expected_net_profit,expected_response_lift_percent
+500.0,10.0,100.0,448,50,500.0,0.0,32.62,65.23,2761.64,552.33,7.4,240.11,340.7
+1000.0,10.0,100.0,448,100,1000.0,0.0,46.11,46.11,3610.86,361.09,14.8,480.21,211.5
+2000.0,10.0,100.0,448,173,1730.0,270.0,56.75,32.8,3945.22,228.05,25.61,830.77,121.62
+3000.0,10.0,100.0,448,173,1730.0,1270.0,56.75,32.8,3945.22,228.05,25.61,830.77,121.62
+5000.0,10.0,100.0,448,173,1730.0,3270.0,56.75,32.8,3945.22,228.05,25.61,830.77,121.62

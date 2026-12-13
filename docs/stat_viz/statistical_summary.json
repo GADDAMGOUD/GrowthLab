@@ -1,0 +1,89 @@
+{
+  "generated_at": "2026-12-12T23:12:39.669557",
+  "hypotheses": {
+    "H0": "p_ad = p_psa",
+    "H1": "p_ad != p_psa"
+  },
+  "group_stats": {
+    "ad": {
+      "n": 564577,
+      "conversions": 14423,
+      "rate": 0.025546559636683747
+    },
+    "psa": {
+      "n": 23524,
+      "conversions": 420,
+      "rate": 0.01785410644448223
+    }
+  },
+  "absolute_lift": 0.007692453192201517,
+  "relative_lift": 0.43085064022225833,
+  "z_test_pooled": {
+    "z": 7.3700781265454145,
+    "p_value": 1.7053025658242404e-13,
+    "significant": "True"
+  },
+  "z_test_unpooled": {
+    "z": 8.657336478930569,
+    "p_value": 0.0,
+    "significant": "True"
+  },
+  "chi_square": {
+    "chi2": 54.318051591383124,
+    "p_value": 1.7052807161560133e-13,
+    "df": 1,
+    "significant": "True"
+  },
+  "confidence_intervals": {
+    "absolute_diff": {
+      "lower": 0.00595090043017032,
+      "upper": 0.009434005954232714
+    },
+    "relative_lift": {
+      "lower": 0.3251040368658362,
+      "upper": 0.5365972435786804
+    },
+    "wilson_ad": [
+      0.02513821650599992,
+      0.025961359215123686
+    ],
+    "wilson_psa": [
+      0.016238943989596074,
+      0.019626711612411318
+    ]
+  },
+  "effect_size_cohens_h": 0.053002578606030915,
+  "effect_size_interpretation": "Small",
+  "srm_check": {
+    "expected_allocation": null,
+    "observed_allocation": {
+      "ad": 0.960000068015528,
+      "psa": 0.039999931984472055
+    },
+    "chi2": null,
+    "p_value": null,
+    "srm_detected": null,
+    "status": "Not verified",
+    "reason": "Original intended allocation is unknown"
+  },
+  "power_analysis": {
+    "post_hoc_power": 0.9999999990438161,
+    "mde_cohens_h": 0.018642835121534262,
+    "sample_size_per_group_80_power": 69847.90111739727,
+    "interpretation": "Post-hoc power is descriptive only. Sample size and MDE estimates depend on design assumptions."
+  },
+  "business_recommendations": [
+    "Statistically significant observed conversion difference; verify randomization before rollout.",
+    "Small effect size; evaluate practical significance.",
+    "SRM cannot be verified without intended allocation.",
+    "Use prospective power analysis for future experiments."
+  ],
+  "limitations": [
+    "Randomization assumption: groups must be properly randomized for causal inference",
+    "Exposure (total_ads) is post-treatment - cannot infer causal effect of exposure intensity",
+    "Multiple testing: exploratory subgroup analyses (day, hour) require FDR correction",
+    "External validity: results may not generalize to other channels/audiences",
+    "Sample size imbalance: small control group (4%) limits precision of control estimates",
+    "Intended allocation is unknown; SRM remains unverified."
+  ]
+}

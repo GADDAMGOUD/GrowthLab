@@ -1,0 +1,1 @@
+"""GrowthLab FastAPI backend package."""

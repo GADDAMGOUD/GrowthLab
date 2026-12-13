@@ -1,0 +1,43 @@
+{
+  "marketing_AB": {
+    "total_users": 588101,
+    "conversion_rate": 0.025239,
+    "ad_users": 564577,
+    "psa_users": 23524,
+    "ad_conversion": 0.025547,
+    "psa_conversion": 0.017854
+  },
+  "marketing_campaign": {
+    "total_customers": 2237,
+    "response_rate": 0.14930710773357175,
+    "response_accepted": 334,
+    "response_declined": 1903,
+    "income_missing": 24,
+    "avg_income": 52236.58156348848,
+    "avg_total_spending": 605.7434063477872,
+    "avg_recency": 49.10460438086723
+  },
+  "key_insights": {
+    "ab_testing": [
+      "Overall conversion rate: 2.5239%",
+      "Treatment (ad) conversion: 2.5547% vs Control (psa): 1.7854%",
+      "Observed lift: 0.7693% absolute (43.1% relative)",
+      "Sample ratio: 96% ad vs 4% psa (potential SRM concern)"
+    ],
+    "customer_personality": [
+      "Campaign response rate: 14.93%",
+      "Income missing: 24 customers (1.1%)",
+      "Average income: $52,237",
+      "Average total spending: $606",
+      "Average recency: 49 days",
+      "Wines dominate spending category"
+    ]
+  },
+  "limitations": [
+    "A/B dataset: 96:4 allocation imbalance requires SRM check before causal claims",
+    "A/B dataset: 'total_ads' is post-experiment exposure (potential reverse causality)",
+    "Customer dataset: 24 missing income values (1.1%) retained for training-time imputation",
+    "Customer dataset: 3 records with unrealistic birth years removed",
+    "Both datasets: Observational associations, not causal evidence"
+  ]
+}

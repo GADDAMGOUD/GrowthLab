@@ -1,0 +1,24 @@
+{
+  "best_model": "Logistic Regression",
+  "threshold": 0.2353493778626592,
+  "accuracy": 0.8504464285714286,
+  "precision": 0.5,
+  "recall": 0.6268656716417911,
+  "f1": 0.5562913907284768,
+  "roc_auc": 0.8866690171191287,
+  "pr_auc": 0.6098331317752368,
+  "brier_score_before_calibration": 0.12972146261152426,
+  "brier_score_after_calibration": 0.08396735704868445,
+  "confusion_matrix": [
+    [
+      339,
+      42
+    ],
+    [
+      25,
+      42
+    ]
+  ],
+  "evaluation_limitation": "Holdout previously examined during development.",
+  "threshold_objective": "Maximum training OOF F1"
+}

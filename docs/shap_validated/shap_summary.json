@@ -1,0 +1,149 @@
+{
+  "model": "Logistic Regression",
+  "explained_model": "Uncalibrated base pipeline",
+  "output_scale": "log_odds",
+  "test_samples": 448,
+  "feature_count": 35,
+  "feature_importance": [
+    {
+      "feature": "num__tenure_days",
+      "importance": 0.8976829310423835
+    },
+    {
+      "feature": "num__recency",
+      "importance": 0.8409272402633442
+    },
+    {
+      "feature": "num__total_accepted_campaigns",
+      "importance": 0.8080166731451903
+    },
+    {
+      "feature": "num__num_store_purchases",
+      "importance": 0.7085896694790935
+    },
+    {
+      "feature": "num__teenhome",
+      "importance": 0.4794216199167283
+    },
+    {
+      "feature": "cat__marital_status_Together",
+      "importance": 0.42812710300967405
+    },
+    {
+      "feature": "cat__marital_status_Married",
+      "importance": 0.40180960317835146
+    },
+    {
+      "feature": "num__mnt_meat",
+      "importance": 0.38585001171234684
+    },
+    {
+      "feature": "cat__education_PhD",
+      "importance": 0.3735966319540323
+    },
+    {
+      "feature": "num__num_catalog_purchases",
+      "importance": 0.3213426111430122
+    },
+    {
+      "feature": "num__kidhome",
+      "importance": 0.2623626919458469
+    },
+    {
+      "feature": "num__num_web_purchases",
+      "importance": 0.25606312318678054
+    },
+    {
+      "feature": "num__num_deals_purchases",
+      "importance": 0.23157340150705283
+    },
+    {
+      "feature": "num__mnt_wines",
+      "importance": 0.21957372326200275
+    },
+    {
+      "feature": "num__num_web_visits_month",
+      "importance": 0.12477536666703457
+    },
+    {
+      "feature": "num__age",
+      "importance": 0.12459724610572401
+    },
+    {
+      "feature": "num__total_children",
+      "importance": 0.10786872461996984
+    },
+    {
+      "feature": "num__mnt_fruits",
+      "importance": 0.09795011762491815
+    },
+    {
+      "feature": "cat__education_Basic",
+      "importance": 0.08359252255556385
+    },
+    {
+      "feature": "cat__education_Master",
+      "importance": 0.08221203360998053
+    },
+    {
+      "feature": "cat__marital_status_Single",
+      "importance": 0.07661005355666486
+    },
+    {
+      "feature": "cat__marital_status_Divorced",
+      "importance": 0.05077098821029152
+    },
+    {
+      "feature": "cat__marital_status_Widow",
+      "importance": 0.04252531811172143
+    },
+    {
+      "feature": "num__rfm_monetary",
+      "importance": 0.04204894247531027
+    },
+    {
+      "feature": "cat__education_2n Cycle",
+      "importance": 0.039781499990799996
+    },
+    {
+      "feature": "num__income",
+      "importance": 0.03504206677403076
+    },
+    {
+      "feature": "num__rfm_frequency",
+      "importance": 0.01838748338561897
+    },
+    {
+      "feature": "num__mnt_fish",
+      "importance": 0.018215627575828407
+    },
+    {
+      "feature": "num__mnt_sweet",
+      "importance": 0.015653825877655132
+    },
+    {
+      "feature": "num__complain",
+      "importance": 0.0060582116952936065
+    },
+    {
+      "feature": "cat__education_Graduation",
+      "importance": 0.005402659883780526
+    },
+    {
+      "feature": "num__mnt_gold",
+      "importance": 0.005131241680147237
+    },
+    {
+      "feature": "cat__marital_status_YOLO",
+      "importance": 0.0
+    },
+    {
+      "feature": "cat__marital_status_Alone",
+      "importance": 0.0
+    },
+    {
+      "feature": "cat__marital_status_Absurd",
+      "importance": 0.0
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+﻿# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Frontend dependencies and builds
+node_modules/
+dist/
+.vite/
+coverage/
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Local editor settings
+.vscode/
+.idea/
+
+# Temporary files and logs
+*.log
+*.tmp
+*.zip
+frontend-src-backup-*/
+frontend-working-backup-*/
+
+# Raw datasets - redistribution permissions not verified
+data/raw/
+
+# Superseded ML artifacts
+data/ml/models/
+docs/shap_viz/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Customer-level datasets and derived records
+data/processed/*.parquet
+data/segmentation/*.parquet
+data/optimizer/*.parquet
+
+# Training and validation records
+data/ml/train_test_split.joblib
+data/ml/validated/validation_split.joblib
+
+# Customer-level SHAP artifacts
+data/ml/shap_explanations.joblib
+data/ml/validated/shap_explanations.joblib
+
+# Superseded machine learning artifacts
+data/ml/best_model.json
+data/ml/feature_metadata.json
+data/ml/model_comparison.json
+data/ml/preprocessing_artifacts.joblib
+
+# Individual customer visualizations
+docs/shap_validated/shap_waterfall_*.png
+frontend/public/shap/shap_waterfall_*.png

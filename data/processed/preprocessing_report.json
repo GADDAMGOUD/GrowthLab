@@ -1,0 +1,67 @@
+{
+  "generated_at": "2026-12-12T22:24:36.332562",
+  "marketing_AB": {
+    "dataset": "marketing_AB.csv",
+    "rows": 588101,
+    "columns": [
+      "Unnamed: 0",
+      "user_id",
+      "test_group",
+      "converted",
+      "total_ads",
+      "most_ads_day",
+      "most_ads_hour"
+    ],
+    "unique_users": 588101,
+    "dup_users": 0,
+    "conversion_rate": 2.5239,
+    "ad_count": 564577,
+    "psa_count": 23524,
+    "ad_conversions": 14423,
+    "psa_conversions": 420
+  },
+  "marketing_campaign": {
+    "dataset": "marketing_campaign.csv",
+    "rows": 2237,
+    "columns": [
+      "customer_id",
+      "year_birth",
+      "education",
+      "marital_status",
+      "income",
+      "kidhome",
+      "teenhome",
+      "dt_customer",
+      "recency",
+      "mnt_wines",
+      "mnt_fruits",
+      "mnt_meat",
+      "mnt_fish",
+      "mnt_sweet",
+      "mnt_gold",
+      "num_deals_purchases",
+      "num_web_purchases",
+      "num_catalog_purchases",
+      "num_store_purchases",
+      "num_web_visits_month",
+      "accepted_cmp3",
+      "accepted_cmp4",
+      "accepted_cmp5",
+      "accepted_cmp1",
+      "accepted_cmp2",
+      "complain",
+      "response"
+    ],
+    "unique_customers": 2237,
+    "dup_customers": 0,
+    "filtered_birth_years": 3,
+    "response_rate": 14.93,
+    "response_accepted": 334,
+    "response_declined": 1903,
+    "income_missing": 24
+  },
+  "python_env": {
+    "pandas": "3.1.2",
+    "numpy": "2.5.5"
+  }
+}
