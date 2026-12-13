@@ -79,7 +79,7 @@ export default function GrowthOptimizer() {
   ] : [];
 
   const comparison = result ? [
-    { name: 'Model targeting', profit: result.expected_net_profit, responses: result.expected_responses },
+    { name: 'Probability-based targeting', profit: result.expected_net_profit, responses: result.expected_responses },
     { name: 'Random targeting', profit: result.random_expected_net_profit, responses: result.random_expected_responses }
   ] : [];
 
@@ -90,7 +90,7 @@ export default function GrowthOptimizer() {
       <header>
         <p className="text-emerald-400 text-xs tracking-widest font-semibold">MARKETING DECISION INTELLIGENCE</p>
         <h1 className="text-3xl font-bold mt-2">Growth Optimizer</h1>
-        <p className="text-slate-400 mt-2">Simulate campaign budgets using calibrated customer response probabilities.</p>
+        <p className="text-slate-400 mt-2">Simulate campaign budgets using model probabilities or synthetic demo data.</p>
         <span className="inline-block mt-3 rounded-lg bg-amber-900 px-3 py-1 text-xs text-amber-200">
           Hypothetical simulation only
         </span>
@@ -146,6 +146,9 @@ export default function GrowthOptimizer() {
       </article>
 
       {result && <>
+        <p className="rounded-lg border border-amber-700 bg-amber-950 p-4 text-amber-200">
+          Data source: {(result as {data_source?: string}).data_source || "Not specified"}
+        </p>
         <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
           {cards.map(({label,value,Icon},i) =>
             <motion.article key={label} className={panel}
@@ -255,7 +258,7 @@ export default function GrowthOptimizer() {
         <div className="space-y-3 text-sm text-slate-300">
           <p>{result?.disclaimer || 'Hypothetical simulation. No real campaign outcome is guaranteed.'}</p>
           <p>Contact costs and response profits are user-defined assumptions, not observed financial data.</p>
-          <p>The simulation uses a previously evaluated customer pool and calibrated response propensity.</p>
+          <p>The simulation uses validated model probabilities locally or synthetic probabilities in the public demo.</p>
           <p>Expected response lift against random targeting is not causal or incremental treatment uplift.</p>
           <p>Validate targeting strategies through randomized experiments before real-world deployment.</p>
         </div>
@@ -263,3 +266,4 @@ export default function GrowthOptimizer() {
     </motion.section>
   );
 }
+

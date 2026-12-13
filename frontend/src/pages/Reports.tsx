@@ -287,7 +287,7 @@ export default function Reports() {
           {label:'Observed conversion lift',value:ab.lift.relative_percent.toFixed(2)+'%',Icon:TrendingUp},
           {label:'Customer segments',value:String(customers.segments.length),Icon:Users},
           {label:'Holdout ROC-AUC',value:pct(metrics.roc_auc),Icon:Brain},
-          {label:'Simulated ROI',value:optimizer.simulated_roi_percent.toFixed(2)+'%',Icon:FileText}
+          {label:'Demo / Simulated ROI',value:optimizer.simulated_roi_percent.toFixed(2)+'%',Icon:FileText}
         ].map(({label,value,Icon})=>
           <motion.article key={label} className={panel} whileHover={{y:-4}}>
             <Icon className="text-emerald-400 mb-3"/>
@@ -362,8 +362,8 @@ export default function Reports() {
           <p>Marketing A/B Testing dataset - Kaggle, faviovaz.</p>
           <p>Customer Personality Analysis dataset - Kaggle, imakash3011.</p>
           <p>Experiment, segmentation and model comparison results are retrieved from the GrowthLab API.</p>
-          <p>Holdout evaluation metrics are loaded from the saved validated ML artifact.</p>
-          <p>Optimization results are calculated using the stated hypothetical scenario.</p>
+          <p>Optimizer data source: {(optimizer as {data_source?: string}).data_source || "Not specified"}</p><p>Holdout evaluation metrics are loaded from the saved validated ML artifact.</p>
+          <p>Optimization results are hypothetical. The public demo may use synthetic customer probabilities.</p>
         </div>
       </article>
 
@@ -374,3 +374,4 @@ export default function Reports() {
     </motion.section>
   );
 }
+

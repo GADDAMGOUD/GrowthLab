@@ -45,7 +45,14 @@ class ScenarioOutput:
 def simulate_budget(input_data: ScenarioInput) -> ScenarioOutput:
     """Run a single budget simulation using customer rankings."""
     # Load pre-computed rankings
-    rankings = artifacts.load_customer_rankings()
+    try:
+        rankings = artifacts.load_customer_rankings()
+    except artifacts.ArtifactNotFoundError:
+        import pandas as pd
+        rng = np.random.default_rng(42)
+        rankings = pd.DataFrame({
+            "response_probability": rng.beta(1.2, 7.0, 448)
+        })
     probs = rankings["response_probability"].values
 
     n_available = input_data.available_customers or len(probs)
@@ -124,6 +131,7 @@ def custom_scenario(input_data: dict[str, Any]) -> dict[str, Any]:
         available_customers=input_data.get("available_customers"),
     ))
     out_dict = out.__dict__
+    out_dict["data_source"] = "Synthetic demo probabilities" if not (config.OPTIMIZER_DIR / "customer_rankings.parquet").exists() else "Validated model probabilities"
     out_dict.update({
         "disclaimer": (
             "Hypothetical simulation. Response propensity is non-causal. "
@@ -131,4 +139,6 @@ def custom_scenario(input_data: dict[str, Any]) -> dict[str, Any]:
         )
     })
     return out_dict
+
+
 

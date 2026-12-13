@@ -1,4 +1,4 @@
-"""GrowthLab FastAPI application entry point."""
+﻿"""GrowthLab FastAPI application entry point."""
 import logging
 from contextlib import asynccontextmanager
 
@@ -57,7 +57,7 @@ app.add_middleware(
 
 # Static files for SHAP visualizations
 from pathlib import Path
-SHAP_STATIC_DIR = Path(__file__).resolve().parents[3] / "docs" / "shap_validated"
+SHAP_STATIC_DIR = config.SHAP_DIR
 if SHAP_STATIC_DIR.exists():
     app.mount("/static/shap", StaticFiles(directory=SHAP_STATIC_DIR), name="shap")
 
