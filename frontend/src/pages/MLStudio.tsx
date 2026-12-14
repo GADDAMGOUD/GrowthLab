@@ -45,7 +45,6 @@ export default function MLStudio() {
   const [metrics, setMetrics] = useState<Metrics | null>(null);
   const [error, setError] = useState('');
   const [attempt, setAttempt] = useState(0);
-  const [waterfall, setWaterfall] = useState(0);
 
   useEffect(() => {
     let active = true;
@@ -235,21 +234,9 @@ export default function MLStudio() {
       </article>
 
       <article className={panel}>
-        <h2 className="text-xl font-semibold mb-2">Individual Prediction Explanations</h2>
-        <p className="text-slate-400 text-sm mb-5">Explore five saved holdout examples.</p>
-        <div className="flex flex-wrap gap-3 mb-5">
-          {[0,1,2,3,4].map(i =>
-            <button key={i} onClick={() => setWaterfall(i)}
-              className={'rounded-lg px-4 py-2 font-medium ' + (waterfall===i ? 'bg-emerald-600' : 'bg-slate-800 hover:bg-slate-700')}>
-              Example {i+1}
-            </button>
-          )}
-        </div>
-        <motion.img key={waterfall} initial={{opacity:0}} animate={{opacity:1}}
-          src={'/shap/shap_waterfall_'+waterfall+'.png'}
-          alt={'SHAP waterfall explanation for example '+(waterfall+1)}
-          className="w-full max-w-4xl mx-auto rounded-xl bg-white"/>
-      </article>
+  <h2 className="text-xl font-semibold mb-2">Responsible Model Explainability</h2>
+  <p className="text-slate-400 text-sm">Individual customer explanations are retained locally for privacy. Aggregate SHAP visualizations are available above.</p>
+</article>
 
       <article className={panel}>
         <h2 className="text-xl font-semibold text-amber-400 mb-4">Model Reliability and Limitations</h2>
@@ -264,3 +251,4 @@ export default function MLStudio() {
     </motion.section>
   );
 }
+

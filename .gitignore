@@ -70,3 +70,5 @@ data/ml/preprocessing_artifacts.joblib
 # Individual customer visualizations
 docs/shap_validated/shap_waterfall_*.png
 frontend/public/shap/shap_waterfall_*.png
+
+private_artifacts/
