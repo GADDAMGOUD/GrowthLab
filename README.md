@@ -362,3 +362,33 @@ Portfolio: https://gaddamgoud.github.io/Harsha-AI-Portfolio/
 ---
 
 GrowthLab - Turn Experiments into Growth.
+
+## Live Application
+
+- **Live Demo:** https://growthlab-iota.vercel.app
+- **GitHub Repository:** https://github.com/GADDAMGOUD/GrowthLab
+- **Backend API:** https://growthlab-api-vo7n.onrender.com
+- **Swagger Documentation:** https://growthlab-api-vo7n.onrender.com/docs
+
+### Deployment Architecture
+
+- Frontend: React, TypeScript, Tailwind CSS and Vercel.
+- Backend: Python, FastAPI and Render.
+- Machine Learning: Scikit-learn and calibrated Logistic Regression.
+- Explainability: Aggregate SHAP visualizations.
+
+### Quality Assurance
+
+- 17 automated backend tests passed locally.
+- All 10 live application pages verified.
+- Five interactive functionality checks passed.
+- Individual customer SHAP images excluded from public deployment.
+
+### Important Notes
+
+- The free backend hosting may experience an initial cold start.
+- Public budget simulations use synthetic demo probabilities.
+- Simulated ROI does not represent actual business profit.
+- Response predictions represent propensity, not causal uplift.
+- Individual customer explanations are retained locally for privacy.
+
